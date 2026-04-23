@@ -1,0 +1,2 @@
+# cursed-awakening-mmodpack
+modpack
